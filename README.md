@@ -29,13 +29,16 @@
 | :--- | :---: | :---: |
 | Жёсткое SQL-правило (`ночь + обнуление + сумма > 200к`) | 31.27% | 18.95% |
 | LightGBM (порог 0.90) | **96.70%** | **85.96%** |
-<img width="1003" height="545" alt="image" src="https://github.com/user-attachments/assets/9c098249-3020-4e41-8931-7999d4f772e0" />
+<img width="447" height="451" alt="image" src="https://github.com/user-attachments/assets/ff9ef40e-9ddf-49bb-9774-f429e80baa8b" />
+
+
 
 
 ### Выводы
 * LightGBM на признаках, известных до завершения транзакции, поднял **Precision в 3 раза** (до 96.70%) и **Recall в 4.5 раза** (до 85.96%) по сравнению с ручным SQL-правилом.
 * Три ключевые фичи, собранные через оконные функции SQL, вошли в топ-10 самых важных признаков модели.
-<img width="842" height="468" alt="image" src="https://github.com/user-attachments/assets/4222682e-6776-41bb-b07f-03fe0dd7361a" />
+<img width="1004" height="542" alt="image" src="https://github.com/user-attachments/assets/807a73e4-1e93-4d65-8c5e-90a55aacd57d" />
+
 
 ### Файлы в репозитории
 * `PaySim_anti_fraud.ipynb` — полный пайплайн: SQL-витрина, EDA, графики, обучение модели и расчёт спасённых средств.
