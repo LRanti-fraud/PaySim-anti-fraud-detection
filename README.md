@@ -41,7 +41,7 @@
 
 
 ### Файлы в репозитории
-* `PaySim_anti_fraud.ipynb` — полный пайплайн: SQL-витрина, EDA, графики, обучение модели и расчёт спасённых средств.
+* `paysim.ipynb` — полный пайплайн: SQL-витрина, EDA, графики, обучение модели и расчёт спасённых средств.
 * `requirements.txt` — список библиотек.
 
 *Исходный файл `paysim.csv` (~490 МБ) не загружен из-за лимитов GitHub, скачать его можно на Kaggle (Synthetic Financial Datasets For Fraud Detection).*
